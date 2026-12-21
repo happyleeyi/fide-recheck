@@ -1,0 +1,5 @@
+# text files are stored with LF, whatever the system that wrote them
+* text=auto
+*.npz binary
+*.pdf binary
+*.png binary
