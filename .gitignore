@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# trained models and the logs of the runs (large, kept only where they were made)
+Q2/runs/**/model_*.pt
+Q2/runs/**/logs/
+Q2/runs_smoke*/
+
+# figures that the Q1 experiments draw (made again by their scripts)
+Q1/figures/exp1_*

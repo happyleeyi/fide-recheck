@@ -1,0 +1,253 @@
+{
+  "steps": 200,
+  "data": "synthetic",
+  "windows": 20000,
+  "bands": {
+    "low": [
+      0,
+      4
+    ],
+    "middle": [
+      5,
+      20
+    ],
+    "high": [
+      21,
+      25
+    ]
+  },
+  "table": [
+    {
+      "band": "low",
+      "gamma": 1.0,
+      "rho": 2.526128310988475,
+      "noise_level_at_crossing": 0.7164028328510623,
+      "alpha_bar_at_crossing": 0.28359716714893773,
+      "crossing_step": 350.7938675398742,
+      "first_step_below_1": 351,
+      "inside_the_shown_iterations": false
+    },
+    {
+      "band": "middle",
+      "gamma": 1.0,
+      "rho": 0.7653275182570962,
+      "noise_level_at_crossing": 0.43353287723781836,
+      "alpha_bar_at_crossing": 0.5664671227621817,
+      "crossing_step": 234.2094744371634,
+      "first_step_below_1": 235,
+      "inside_the_shown_iterations": false
+    },
+    {
+      "band": "high",
+      "gamma": 1.0,
+      "rho": 0.35043231028048927,
+      "noise_level_at_crossing": 0.259496390609688,
+      "alpha_bar_at_crossing": 0.7405036093903119,
+      "crossing_step": 169.11388900846993,
+      "first_step_below_1": 170,
+      "inside_the_shown_iterations": true
+    },
+    {
+      "band": "high",
+      "gamma": 1.1,
+      "rho": 0.4240230954393921,
+      "noise_level_at_crossing": 0.29776419834578377,
+      "alpha_bar_at_crossing": 0.7022358016542163,
+      "crossing_step": 183.805547250775,
+      "first_step_below_1": 184,
+      "inside_the_shown_iterations": true
+    },
+    {
+      "band": "high",
+      "gamma": 2.0,
+      "rho": 1.401729241121957,
+      "noise_level_at_crossing": 0.5836333326512465,
+      "alpha_bar_at_crossing": 0.41636666734875344,
+      "crossing_step": 291.8211041935833,
+      "first_step_below_1": 292,
+      "inside_the_shown_iterations": false
+    },
+    {
+      "band": "high",
+      "gamma": 3.0,
+      "rho": 3.1538907925244035,
+      "noise_level_at_crossing": 0.7592618463153481,
+      "alpha_bar_at_crossing": 0.2407381536846518,
+      "crossing_step": 373.15472260789,
+      "first_step_below_1": 374,
+      "inside_the_shown_iterations": false
+    }
+  ],
+  "per_bin": [
+    {
+      "bin": 0,
+      "rho": 2.9149976029700055,
+      "rho_ar1_spectrum": 3.0,
+      "crossing_step_no_inflation": 365.2277962605763
+    },
+    {
+      "bin": 1,
+      "rho": 2.8121708217622454,
+      "rho_ar1_spectrum": 2.9082696990594505,
+      "crossing_step_no_inflation": 361.6096005975342
+    },
+    {
+      "bin": 2,
+      "rho": 2.627076201662592,
+      "rho_ar1_spectrum": 2.665085724819803,
+      "crossing_step_no_inflation": 354.7456501454732
+    },
+    {
+      "bin": 3,
+      "rho": 2.28188703355958,
+      "rho_ar1_spectrum": 2.342114076414364,
+      "crossing_step_no_inflation": 340.5393897983728
+    },
+    {
+      "bin": 4,
+      "rho": 1.994509894987952,
+      "rho_ar1_spectrum": 2.0069933283475176,
+      "crossing_step_no_inflation": 326.98659275949683
+    },
+    {
+      "bin": 5,
+      "rho": 1.6907325771887398,
+      "rho_ar1_spectrum": 1.7007458120453973,
+      "crossing_step_no_inflation": 310.42650524511623
+    },
+    {
+      "bin": 6,
+      "rho": 1.4599172491606474,
+      "rho_ar1_spectrum": 1.439452669209234,
+      "crossing_step_no_inflation": 295.83713023822116
+    },
+    {
+      "bin": 7,
+      "rho": 1.235258560726387,
+      "rho_ar1_spectrum": 1.2243378575865407,
+      "crossing_step_no_inflation": 279.4284696849194
+    },
+    {
+      "bin": 8,
+      "rho": 1.07608284970076,
+      "rho_ar1_spectrum": 1.0501654146740815,
+      "crossing_step_no_inflation": 266.090982328551
+    },
+    {
+      "bin": 9,
+      "rho": 0.9280260879527311,
+      "rho_ar1_spectrum": 0.9099504444921538,
+      "crossing_step_no_inflation": 252.03704885347085
+    },
+    {
+      "bin": 10,
+      "rho": 0.815001231238379,
+      "rho_ar1_spectrum": 0.7970388365322377,
+      "crossing_step_no_inflation": 239.9617507310435
+    },
+    {
+      "bin": 11,
+      "rho": 0.7279853798706835,
+      "rho_ar1_spectrum": 0.7058035119226265,
+      "crossing_step_no_inflation": 229.681138607783
+    },
+    {
+      "bin": 12,
+      "rho": 0.6459800737045762,
+      "rho_ar1_spectrum": 0.6317334997212553,
+      "crossing_step_no_inflation": 219.04190313506533
+    },
+    {
+      "bin": 13,
+      "rho": 0.5795133854088899,
+      "rho_ar1_spectrum": 0.5713021147265019,
+      "crossing_step_no_inflation": 209.60675574343787
+    },
+    {
+      "bin": 14,
+      "rho": 0.5337259145437452,
+      "rho_ar1_spectrum": 0.5217822107393691,
+      "crossing_step_no_inflation": 202.61030818871495
+    },
+    {
+      "bin": 15,
+      "rho": 0.49280360999931816,
+      "rho_ar1_spectrum": 0.4810723697727848,
+      "crossing_step_no_inflation": 195.96293714525007
+    },
+    {
+      "bin": 16,
+      "rho": 0.452754275995484,
+      "rho_ar1_spectrum": 0.4475529705940853,
+      "crossing_step_no_inflation": 189.04745103420433
+    },
+    {
+      "bin": 17,
+      "rho": 0.4344466172935448,
+      "rho_ar1_spectrum": 0.41997353948808946,
+      "crossing_step_no_inflation": 185.7359727947973
+    },
+    {
+      "bin": 18,
+      "rho": 0.41150166120971,
+      "rho_ar1_spectrum": 0.39736699547824567,
+      "crossing_step_no_inflation": 181.4405791770728
+    },
+    {
+      "bin": 19,
+      "rho": 0.38776173657645985,
+      "rho_ar1_spectrum": 0.3789852904223384,
+      "crossing_step_no_inflation": 176.81266327039725
+    },
+    {
+      "bin": 20,
+      "rho": 0.373749081543485,
+      "rho_ar1_spectrum": 0.36425148604840746,
+      "crossing_step_no_inflation": 173.98646690962497
+    },
+    {
+      "bin": 21,
+      "rho": 0.3624636819576433,
+      "rho_ar1_spectrum": 0.3527242833966586,
+      "crossing_step_no_inflation": 171.6549049169282
+    },
+    {
+      "bin": 22,
+      "rho": 0.3520878103248707,
+      "rho_ar1_spectrum": 0.3440719747439507,
+      "crossing_step_no_inflation": 169.46670599337617
+    },
+    {
+      "bin": 23,
+      "rho": 0.352507573708053,
+      "rho_ar1_spectrum": 0.33805358894839094,
+      "crossing_step_no_inflation": 169.5560965047483
+    },
+    {
+      "bin": 24,
+      "rho": 0.34401329146512194,
+      "rho_ar1_spectrum": 0.3345056341498942,
+      "crossing_step_no_inflation": 167.73294720701412
+    },
+    {
+      "bin": 25,
+      "rho": 0.3410891939467573,
+      "rho_ar1_spectrum": 0.3333333333333333,
+      "crossing_step_no_inflation": 167.09842150150936
+    }
+  ],
+  "gamma_equalizing_high_and_low": 2.6848846512513074,
+  "window": 50,
+  "schedule": "first200of1000",
+  "schedule_label": "first 200 of 1000 steps (beta 1e-4 to 0.02)",
+  "beta_start": 0.0001,
+  "beta_end": 0.02,
+  "total_steps": 1000,
+  "shown_iterations": 200,
+  "early_steps_definition": "steps with alpha_bar >= 0.9",
+  "last_step_with_alpha_bar_at_least_0.9": 98,
+  "noise_level_at_that_step": 0.09927087553730085,
+  "ellipse_end": 120,
+  "noise_level_at_ellipse_end": 0.143033168734095,
+  "noise_level_at_last_shown_iteration": 0.3409614917682059
+}

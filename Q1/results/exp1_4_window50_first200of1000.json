@@ -1,0 +1,73 @@
+{
+  "steps": 200,
+  "runs_per_signal": 10000,
+  "height": 3.0,
+  "bump_width": 5.0,
+  "noise_seeds": {
+    "spike": 4,
+    "bump": 5
+  },
+  "high_band_power_share": {
+    "spike": 0.19230769230769232,
+    "bump": 2.620889991422044e-07
+  },
+  "max_abs_difference": 0.0074383230975747505,
+  "max_abs_z": 1.849844897695173,
+  "mean_abs_z": 0.5495311910113877,
+  "max_abs_difference_with_same_noise": 0.0,
+  "table": [
+    {
+      "step": 10,
+      "spike": 0.03509088173182227,
+      "bump": 0.03480557130032334,
+      "formula": 0.03480539202583971,
+      "difference": 0.0002853104314989238,
+      "z": 0.7661391779023741
+    },
+    {
+      "step": 20,
+      "spike": 0.06106629014739319,
+      "bump": 0.06083112354938585,
+      "formula": 0.060996759224698396,
+      "difference": 0.00023516659800734002,
+      "z": 0.3592032076848278
+    },
+    {
+      "step": 50,
+      "spike": 0.13978174256124673,
+      "bump": 0.14071185250243715,
+      "formula": 0.14030806613206256,
+      "difference": -0.0009301099411904157,
+      "z": -0.6277487222042881
+    },
+    {
+      "step": 100,
+      "spike": 0.28460247929598265,
+      "bump": 0.2863359321828382,
+      "formula": 0.28672277611494923,
+      "difference": -0.0017334528868555577,
+      "z": -0.5829205489851106
+    },
+    {
+      "step": 200,
+      "spike": 0.6715809911593984,
+      "bump": 0.6641426680618236,
+      "formula": 0.6681617782061785,
+      "difference": 0.0074383230975747505,
+      "z": 1.1366504882443282
+    }
+  ],
+  "window": 50,
+  "schedule": "first200of1000",
+  "schedule_label": "first 200 of 1000 steps (beta 1e-4 to 0.02)",
+  "beta_start": 0.0001,
+  "beta_end": 0.02,
+  "total_steps": 1000,
+  "shown_iterations": 200,
+  "early_steps_definition": "steps with alpha_bar >= 0.9",
+  "last_step_with_alpha_bar_at_least_0.9": 98,
+  "noise_level_at_that_step": 0.09927087553730085,
+  "ellipse_end": 120,
+  "noise_level_at_ellipse_end": 0.143033168734095,
+  "noise_level_at_last_shown_iteration": 0.3409614917682059
+}

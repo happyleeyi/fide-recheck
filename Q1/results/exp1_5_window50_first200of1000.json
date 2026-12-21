@@ -1,0 +1,85 @@
+{
+  "steps": 200,
+  "data": "synthetic",
+  "runs": 10000,
+  "summary": {
+    "bm": {
+      "max_abs_difference": 0.0050882271640448895,
+      "max_relative_difference": 0.015223815925662017,
+      "max_abs_z": 1.9776004042399873,
+      "mean_abs_z": 0.5797398249514736
+    },
+    "min": {
+      "max_abs_difference": 0.004361201258344494,
+      "max_relative_difference": 0.01357138986642325,
+      "max_abs_z": 1.8098450859441335,
+      "mean_abs_z": 0.5713722694473617
+    },
+    "others_mean": {
+      "max_abs_difference": 0.0005887012121991719,
+      "max_relative_difference": 0.0028062547869309048,
+      "max_abs_z": 2.6032165188897096,
+      "mean_abs_z": 0.8467707052760294
+    }
+  },
+  "table": [
+    {
+      "step": 10,
+      "bm_sim": 0.034914638031862066,
+      "min_sim": 0.034488878828973085,
+      "others_mean_sim": 0.03477767021171749,
+      "bm_formula": 0.03477200563715026,
+      "min_formula": 0.03477208280997749,
+      "others_mean_formula": 0.03473889281399518
+    },
+    {
+      "step": 20,
+      "bm_sim": 0.06128861312105055,
+      "min_sim": 0.06082964767653475,
+      "others_mean_sim": 0.0606759786196053,
+      "bm_formula": 0.060819224969023616,
+      "min_formula": 0.06081963557101393,
+      "others_mean_formula": 0.060643063474798704
+    },
+    {
+      "step": 50,
+      "bm_sim": 0.13821710283797156,
+      "min_sim": 0.13807189897333993,
+      "others_mean_sim": 0.13648517097979784,
+      "bm_formula": 0.13829759239236405,
+      "min_formula": 0.13830225785757844,
+      "others_mean_formula": 0.13629704441104873
+    },
+    {
+      "step": 100,
+      "bm_sim": 0.2729788439625001,
+      "min_sim": 0.2716612600060369,
+      "others_mean_sim": 0.2594002460628748,
+      "bm_formula": 0.2730063943580331,
+      "min_formula": 0.27303856307616275,
+      "others_mean_formula": 0.25922993469352146
+    },
+    {
+      "step": 200,
+      "bm_sim": 0.5830363761514616,
+      "min_sim": 0.581813483604727,
+      "others_mean_sim": 0.48798930845856664,
+      "bm_formula": 0.579671142478616,
+      "min_formula": 0.5798855552660669,
+      "others_mean_formula": 0.4876840583875412
+    }
+  ],
+  "window": 50,
+  "schedule": "first200of1000",
+  "schedule_label": "first 200 of 1000 steps (beta 1e-4 to 0.02)",
+  "beta_start": 0.0001,
+  "beta_end": 0.02,
+  "total_steps": 1000,
+  "shown_iterations": 200,
+  "early_steps_definition": "steps with alpha_bar >= 0.9",
+  "last_step_with_alpha_bar_at_least_0.9": 98,
+  "noise_level_at_that_step": 0.09927087553730085,
+  "ellipse_end": 120,
+  "noise_level_at_ellipse_end": 0.143033168734095,
+  "noise_level_at_last_shown_iteration": 0.3409614917682059
+}
