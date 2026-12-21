@@ -50,10 +50,10 @@ CPU에서 1분이 걸리지 않습니다.
 |---|---|---|
 | 0 | `python check_setup.py` | 공통 코드의 점검. 보고서의 수치는 없음 |
 | 1 | `python exp1_1_single_run.py` | 한 번씩 실행한 6개. block maximum이 중앙값보다 큰 비율이 처음 120 step에서 24% ~ 92%이고, inflation을 해도 많아야 24%에서 35%로 바뀜 |
-| 2 | `python exp1_2_mean_vs_median.py` | 10,000번 실행. 1.18배, 창 최솟값, step 200의 중앙값 0.41, 그림 1의 왼쪽 칸 |
+| 2 | `python exp1_2_mean_vs_median.py` | 10,000번 실행. 1.18배, 창 최솟값, step 200의 중앙값 0.42, 그림 1의 왼쪽 칸 |
 | 3 | `python exp1_3_many_runs.py` | 1,000번 실행. inflation이 있든 없든 52% |
 | 4 | `python exp1_4_spike_vs_bump.py` | 높이가 같은 스파이크와 언덕의 잔차가 같음 |
-| 5 | `python exp1_5_formula.py` | 잔차 식이 곡선을 1.5% 이내로 재현 |
+| 5 | `python exp1_5_formula.py` | 잔차 식이 곡선을 1.6% 이내로 재현 |
 | 6 | `python exp1_6_band_snr.py` | 대역별 SNR. step 169와 351, 노이즈 수준 0.26과 0.72, 파워 0.35와 2.53, inflation을 했을 때의 step 184, 292, 373, 그림 1의 나머지 두 칸 |
 | 7 | `python report_figures.py` | 그림 1. 2번과 6번의 결과로 그림 |
 

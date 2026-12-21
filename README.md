@@ -50,10 +50,10 @@ numbers. Each script writes `results/<name>.json`, `results/<name>.npz` and a fi
 |---|---|---|
 | 0 | `python check_setup.py` | checks of the shared code, no number of the report |
 | 1 | `python exp1_1_single_run.py` | six single runs. The block maximum is above the median in 24% to 92% of the first 120 steps, and inflation changes this at most from 24% to 35% |
-| 2 | `python exp1_2_mean_vs_median.py` | 10,000 runs. The ratio 1.18, the window minimum, the median of 0.41 at step 200, and the left panel of Figure 1 |
+| 2 | `python exp1_2_mean_vs_median.py` | 10,000 runs. The ratio 1.18, the window minimum, the median of 0.42 at step 200, and the left panel of Figure 1 |
 | 3 | `python exp1_3_many_runs.py` | 1,000 runs. The 52% with and without inflation |
 | 4 | `python exp1_4_spike_vs_bump.py` | a spike and a bump with the same peak have the same residual |
-| 5 | `python exp1_5_formula.py` | the residual formula reproduces the curves within 1.5% |
+| 5 | `python exp1_5_formula.py` | the residual formula reproduces the curves within 1.6% |
 | 6 | `python exp1_6_band_snr.py` | band SNR. Steps 169 and 351, noise levels 0.26 and 0.72, power 0.35 and 2.53, steps 184, 292 and 373 with inflation, and the other two panels of Figure 1 |
 | 7 | `python report_figures.py` | Figure 1, from the results of steps 2 and 6 |
 
