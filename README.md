@@ -140,11 +140,3 @@ github.com/galib19/FIDE.
 | Section 4, 0.86 to 1.19 times the printed values | printed by step 7 of Q2 |
 | Section 4, the bin with the largest error in each seed | printed by step 7 of Q2 |
 | Section 4, all other numbers | Tables 1 and 2 |
-
-## What was checked
-
-From a fresh copy of this repository, every command above except step 4 of Q2 was run on a
-CPU. The Q1 results and the two check results came out equal to the stored files, the image
-of Figure 1 came out equal (its PDF differs only in the creation date), and the two tables
-came out equal to the tables of the report. The training itself (step 4) was not repeated. Whether another GPU or another PyTorch version gives the same trained models was
-not tested.
